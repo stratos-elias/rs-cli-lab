@@ -1,0 +1,5 @@
+# local ignores - stratos-elias
+tmp/
+dist/
+*.swo
+target/
